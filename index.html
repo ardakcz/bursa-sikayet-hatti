@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bursa Belediyesi Akıllı Şikâyet Hattı | Takım Rigel</title>
+  <meta name="description" content="Vatandaş şikâyetlerini su, yol, temizlik, ulaşım ve park birimlerine sınıflandıran, emin olmadığı metinleri insan incelemesine bırakan çağrı merkezi aracı.">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kapsayici">
+      <span class="rozet">🏛️ Bursa Belediyesi · Çağrı Merkezi Yardımcısı</span>
+      <h1>Akıllı Şikâyet Sınıflandırma Sistemi</h1>
+      <p>Günde 800 yazılı şikâyeti <strong>Su, Yol, Temizlik, Ulaşım, Park</strong> birimlerine yönlendirir; emin olmadığında <strong>insan incelemesine</strong> bırakır.</p>
+    </div>
+  </header>
+
+  <main class="kapsayici">
+    <section class="kart" aria-labelledby="girdi-baslik">
+      <h2 id="girdi-baslik">Vatandaş Şikâyet Metni</h2>
+      <label for="sikayet-metni" class="etiket">Şikâyeti yazın veya örneklerden birini seçin:</label>
+      <textarea id="sikayet-metni" rows="4" maxlength="1000" placeholder='Örn: "çöpler toplanmıyo koku var" veya "otobüs 40 dk gelmedi 1/K hattı"'></textarea>
+
+      <div class="ornekler" aria-label="Hızlı örnek şikâyetler">
+        <button type="button" class="ornek-btn" data-ornek="sokağımızda 3 gündür su yok">💧 Su yok</button>
+        <button type="button" class="ornek-btn" data-ornek="çöpler toplanmıyo koku var">🧹 Çöp koku</button>
+        <button type="button" class="ornek-btn" data-ornek="otobüs 40 dk gelmedi 1/K hattı">🚌 1/K Otobüs</button>
+        <button type="button" class="ornek-btn" data-ornek="parktaki salıncak kırık">🌳 Salıncak kırık</button>
+        <button type="button" class="ornek-btn" data-ornek="caddede kocaman cukur var arabalarin lastigi patliyo">🛣️ Çukur (yazım hatalı)</button>
+        <button type="button" class="ornek-btn" data-ornek="parkın yanındaki yolda su borusu patlamış her yer çöp doldu">❓ Çoklu / Belirsiz</button>
+      </div>
+
+      <div class="eylemler">
+        <button type="button" id="tahmin-btn" class="btn-ana">Birimi Tahmin Et</button>
+        <button type="button" id="temizle-btn" class="btn-ikincil">Temizle</button>
+      </div>
+
+      <p class="kvkk-not">
+        🔒 <strong>KVKK Gizlilik Notu:</strong> Bu ekran yalnızca şikâyet konusunu belirler. Metin kutusuna T.C. kimlik no, telefon veya kişisel isim yazmayınız. Tüm analiz tarayıcınızda yerel olarak yapılır.
+      </p>
+    </section>
+
+    <section id="sonuc-alani" class="kart sonuc-kart" hidden aria-live="polite">
+      <div class="sonuc-ust">
+        <span id="sonuc-rozet" class="durum-rozet"></span>
+        <strong id="sonuc-guven"></strong>
+      </div>
+      <h2 id="sonuc-birim"></h2>
+      <p id="sonuc-aciklama"></p>
+      <div id="eslesen-kelimeler" class="kelime-etiketleri"></div>
+      <div id="skor-cubuklari" class="skor-listesi"></div>
+    </section>
+
+    <section class="kart" aria-labelledby="analiz-baslik">
+      <div class="analiz-ust">
+        <div>
+          <h2 id="analiz-baslik">Birim Bazında Hata Analizi (75 Etiketli Örnek)</h2>
+          <p class="soluk">Hocanın notu gereği genel doğruluk yerine her birimin kendi hassasiyetini, yanlış yönlendirmelerini ve insana bırakılan vakalarını canlı ölçün.</p>
+        </div>
+        <button type="button" id="test-calistir-btn" class="btn-ana">📊 75 Örneği Test Et</button>
+      </div>
+      <div id="test-ozet" class="test-ozet" hidden></div>
+      <div class="tablo-sarici">
+        <table id="hata-tablosu" hidden>
+          <thead>
+            <tr>
+              <th>Birim</th>
+              <th>Örnek</th>
+              <th>Doğru</th>
+              <th>Yanlış Birim</th>
+              <th>İnsana Bırakılan</th>
+              <th>Birim Başarısı</th>
+            </tr>
+          </thead>
+          <tbody id="hata-govde"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="kapsayici">
+      Takım Rigel · Yapay Zekâya Giriş (İçerik &amp; Veri Seti: Arda Kaçmaz) · Bag-of-Words Sınıflandırıcı
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
