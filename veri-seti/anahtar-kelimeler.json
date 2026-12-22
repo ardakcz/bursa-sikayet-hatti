@@ -1,0 +1,64 @@
+{
+  "aciklama": "Bursa Belediyesi Şikâyet Hattı — Basit Kelime Sayma (Bag of Words) Sözlüğü ve Yazım Hatası Varyantları",
+  "hazirlayan": "Arda Kaçmaz (İçerik — Takım Rigel)",
+  "onerilen_guven_esigi": 0.6,
+  "minimum_eslesme_puani": 2,
+  "birimler": {
+    "su": {
+      "gorunen_ad": "Su ve Kanalizasyon (BUSKİ)",
+      "anahtar_kelimeler": [
+        "su", "susuz", "kesinti", "kesik", "boru", "patlak", "patladi", "patlamis",
+        "buski", "musluk", "camurlu", "sayac", "saat", "fatura", "basinc",
+        "logar", "kanalizasyon", "mazgal", "cesme", "akmiyor", "akmiyo", "akiyo", "icme"
+      ],
+      "guclu_kelimeler": ["buski", "kanalizasyon", "logar", "su yok", "su kesik", "su borusu", "musluk"]
+    },
+    "yol": {
+      "gorunen_ad": "Yol, Asfalt ve Kaldırım (Fen İşleri)",
+      "anahtar_kelimeler": [
+        "yol", "cukur", "asfalt", "kaldirim", "tas", "kasis", "trafik", "lamba",
+        "sinyalizasyon", "aydinlatma", "direk", "yaya", "gecit", "rampa",
+        "micir", "kazi", "bariyer", "merdiven", "cadde", "sokak"
+      ],
+      "guclu_kelimeler": ["cukur", "asfalt", "kaldirim", "kasis", "yaya gecidi", "trafik lambasi"]
+    },
+    "temizlik": {
+      "gorunen_ad": "Temizlik İşleri ve Çevre Sağlığı",
+      "anahtar_kelimeler": [
+        "cop", "copler", "konteyner", "konteynir", "koku", "kokuyor", "toplanmiyor",
+        "toplanmiyo", "supurme", "pis", "pislik", "geri donusum", "moloz", "atik",
+        "pazar", "yikanmadi", "ilaclama", "sinek", "hasere", "izmarit", "plastik", "kamyon"
+      ],
+      "guclu_kelimeler": ["cop", "copler", "konteyner", "konteynir", "moloz", "ilaclama", "geri donusum"]
+    },
+    "ulasim": {
+      "gorunen_ad": "Toplu Ulaşım (BURULAŞ)",
+      "anahtar_kelimeler": [
+        "otobus", "bursaray", "metro", "tramvay", "durak", "hat", "sefer", "sofor",
+        "bursakart", "burulas", "gelmedi", "gelmiyo", "dolu", "kalabalik", "klima",
+        "ekspres", "1/k", "43/d", "t1", "binemiyoruz", "saatleri"
+      ],
+      "guclu_kelimeler": ["otobus", "bursaray", "metro", "tramvay", "bursakart", "burulas", "durak", "sofor"]
+    },
+    "park": {
+      "gorunen_ad": "Park ve Bahçeler",
+      "anahtar_kelimeler": [
+        "park", "salincak", "kaydirak", "bank", "oyun", "cocuk", "cim", "sulama",
+        "agac", "budama", "dal", "spor aleti", "kulturpark", "botanik", "cicek",
+        "yesil", "cit", "golgelik", "oturma"
+      ],
+      "guclu_kelimeler": ["park", "salincak", "kaydirak", "bank", "kulturpark", "botanik", "budama"]
+    }
+  },
+  "yazim_normallestirme_ornekleri": {
+    "toplanmiyo": "toplanmiyor",
+    "gelmiyo": "gelmiyor",
+    "akiyo": "akiyor",
+    "patliyo": "patliyor",
+    "yanmiyo": "yanmiyor",
+    "calismiyo": "calismiyor",
+    "konteynir": "konteyner",
+    "dk": "dakika",
+    "mah": "mahalle"
+  }
+}
