@@ -1,0 +1,135 @@
+:root {
+  --ana: #0f4c5c;
+  --ana-koyu: #09323d;
+  --vurgu: #2a9d8f;
+  --uyari: #b45309;
+  --hata: #b91c1c;
+  --zemin: #f4f7f8;
+  --kart: #ffffff;
+  --metin: #1a2428;
+  --soluk: #52636b;
+  --sinir: #d7e1e5;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--zemin);
+  color: var(--metin);
+  line-height: 1.6;
+}
+
+.kapsayici {
+  width: min(100% - 1.5rem, 920px);
+  margin-inline: auto;
+}
+
+.ust {
+  background: linear-gradient(135deg, var(--ana-koyu), var(--ana));
+  color: #fff;
+  padding: 1.75rem 0;
+}
+
+.rozet {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ust h1 { margin: 0.5rem 0 0.35rem; font-size: clamp(1.45rem, 3.5vw, 2rem); }
+.ust p { margin: 0; color: #e2eff2; font-size: 0.96rem; }
+
+.kart {
+  background: var(--kart);
+  border: 1px solid var(--sinir);
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin: 1.25rem 0;
+  box-shadow: 0 4px 14px rgba(15, 76, 92, 0.06);
+}
+
+.kart h2 { margin: 0 0 0.65rem; font-size: 1.2rem; }
+.etiket { display: block; font-weight: 600; margin-bottom: 0.45rem; font-size: 0.95rem; }
+.soluk { color: var(--soluk); margin: 0 0 0.75rem; font-size: 0.92rem; }
+
+textarea {
+  width: 100%;
+  padding: 0.85rem;
+  border: 2px solid var(--sinir);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+}
+textarea:focus { outline: none; border-color: var(--ana); }
+
+.ornekler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.75rem 0;
+}
+
+.ornek-btn {
+  border: 1px solid var(--sinir);
+  background: var(--zemin);
+  color: var(--metin);
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ornek-btn:hover { border-color: var(--ana); color: var(--ana); }
+
+.eylemler { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 0.75rem; }
+
+.btn-ana, .btn-ikincil {
+  padding: 0.7rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+.btn-ana { background: var(--ana); color: #fff; }
+.btn-ana:hover { background: var(--ana-koyu); }
+.btn-ikincil { background: #fff; color: var(--metin); border-color: var(--sinir); }
+
+.kvkk-not {
+  margin: 0.9rem 0 0;
+  font-size: 0.84rem;
+  color: var(--soluk);
+  background: #f8fafb;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  border-left: 3px solid var(--ana);
+}
+
+.sonuc-ust { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+.durum-rozet { padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.82rem; font-weight: 700; }
+.durum-yuksek { background: #dcfce7; color: #14532d; }
+.durum-orta { background: #fef3c7; color: #78350f; }
+.durum-insan { background: #fee2e2; color: #7f1d1d; }
+
+.kelime-etiketleri { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0; }
+.kelime-etiket { background: #e6f2f4; color: var(--ana-koyu); padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.84rem; font-weight: 600; }
+
+.skor-listesi { display: grid; gap: 0.45rem; margin-top: 0.85rem; }
+.skor-satir { display: grid; grid-template-columns: 110px 1fr 48px; align-items: center; gap: 0.5rem; font-size: 0.88rem; }
+.bar-dis { height: 10px; background: #e5ecef; border-radius: 999px; overflow: hidden; }
+.bar-ic { height: 100%; background: var(--vurgu); border-radius: 999px; }
+
+.analiz-ust { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.test-ozet { margin: 0.85rem 0; padding: 0.75rem 1rem; border-radius: 10px; background: #e6f2f4; font-weight: 600; font-size: 0.92rem; }
+
+.tablo-sarici { overflow-x: auto; margin-top: 0.75rem; }
+table { width: 100%; border-collapse: collapse; min-width: 520px; font-size: 0.9rem; }
+th, td { padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--sinir); text-align: left; }
+thead th { background: var(--zemin); }
+
+.alt { text-align: center; padding: 1.5rem 0; font-size: 0.85rem; color: var(--soluk); }
